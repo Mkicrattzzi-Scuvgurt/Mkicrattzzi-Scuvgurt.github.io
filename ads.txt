@@ -1,0 +1,11 @@
+# Authorized Digital Sellers
+# https://ad-bet-rush--kitamish.replit.app/ads.txt
+#
+# Google AdSense permits multiple Publisher IDs on one site.
+# Each additional publisher must:
+#   1. Add this site URL to the Sites tab in their own AdSense account
+#   2. Contact the site owner to have their Publisher ID added here
+#   3. Format: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# Primary publisher
+google.com, pub-5657497664413106, DIRECT, f08c47fec0942fa0

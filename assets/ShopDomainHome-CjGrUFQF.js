@@ -1,0 +1,1 @@
+import{j as t}from"./index-B1MopWss.js";function o(){return t.jsx("iframe",{src:"/mkicrattzzi-shop/",title:"Mkicrattzzi Shop",style:{position:"fixed",inset:0,display:"block",width:"100%",height:"100%",border:0,background:"#090910"}})}export{o as default};
