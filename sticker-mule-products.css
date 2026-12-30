@@ -1,0 +1,212 @@
+/* Newest Sticker Mule products for the Mkicrattzzi Scuvgurt shop. */
+#mkic-sticker-mule-new {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 64rem;
+  margin: 0;
+  padding: 1.15rem 1rem 1.35rem;
+  border-radius: 1.5rem;
+  background: rgba(95, 112, 106, 0.2);
+  border: 1px solid rgba(240, 242, 230, 0.14);
+  color: #f0f2e6;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body > #mkic-sticker-mule-new {
+  width: min(64rem, calc(100% - 2rem));
+  margin: 1rem auto 0;
+}
+
+#mkic-sticker-mule-new *,
+#mkic-sticker-mule-new *::before,
+#mkic-sticker-mule-new *::after {
+  box-sizing: border-box;
+}
+
+#mkic-sticker-mule-new .mkic-sm-new__eyebrow {
+  margin: 0;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e5dfae;
+}
+
+#mkic-sticker-mule-new .mkic-sm-new__title {
+  margin: 0.4rem 0 0;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+#mkic-sticker-mule-new .mkic-sm-new__lead {
+  margin: 0.45rem auto 0;
+  max-width: 36rem;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(240, 242, 230, 0.78);
+}
+
+#mkic-sticker-mule-new .mkic-sm-new__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.1rem 0 0;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+  height: 100%;
+  padding: 0.85rem;
+  border-radius: 1rem;
+  background: rgba(95, 112, 106, 0.2);
+  border: 1px solid rgba(240, 242, 230, 0.14);
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__media {
+  display: block;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: rgba(53, 75, 73, 0.5);
+  aspect-ratio: 4 / 5;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #111816;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0 0.15rem 0.1rem;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__title {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__type {
+  display: inline-flex;
+  max-width: 100%;
+  padding: 0.22rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+  color: #e5dfae;
+  background: rgba(107, 154, 157, 0.16);
+  border: 1px solid rgba(119, 183, 193, 0.3);
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__price {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #e5dfae;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__credit {
+  margin: 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: rgba(240, 242, 230, 0.68);
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__buy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: auto;
+  padding: 0.7rem 0.6rem;
+  border-radius: 0.75rem;
+  background: #526b70;
+  color: #f0f2e6;
+  text-decoration: none;
+  text-align: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__buy:hover,
+#mkic-sticker-mule-new .mkic-sm-card__buy:focus-visible {
+  background: #40595a;
+  color: #e5dfae;
+}
+
+#mkic-sticker-mule-new .mkic-sm-card__buy:focus-visible,
+#mkic-sticker-mule-new .mkic-sm-card__media:focus-visible {
+  outline: 2px solid #e5dfae;
+  outline-offset: 2px;
+}
+
+@media (min-width: 640px) {
+  #mkic-sticker-mule-new {
+    padding: 1.4rem 1.5rem 1.6rem;
+  }
+
+  body > #mkic-sticker-mule-new {
+    width: min(64rem, calc(100% - 3rem));
+    margin-top: 1.25rem;
+  }
+
+  #mkic-sticker-mule-new .mkic-sm-new__title {
+    font-size: 1.25rem;
+  }
+
+  #mkic-sticker-mule-new .mkic-sm-new__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.9rem;
+  }
+
+  #mkic-sticker-mule-new .mkic-sm-card {
+    padding: 1rem;
+  }
+
+  #mkic-sticker-mule-new .mkic-sm-card__title {
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 960px) {
+  #mkic-sticker-mule-new .mkic-sm-new__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  body > #mkic-sticker-mule-new {
+    width: min(64rem, calc(100% - 5rem));
+    margin-top: 1.5rem;
+  }
+}
