@@ -1,0 +1,149 @@
+/* Marketplace directory for the Mkicrattzzi Scuvgurt shop. */
+#mkic-shop-links {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 64rem;
+  margin: 0;
+  padding: 1.15rem 1rem 1.25rem;
+  border-radius: 1.5rem;
+  background: rgba(95, 112, 106, 0.28);
+  border: 1px solid rgba(240, 242, 230, 0.16);
+  color: #f0f2e6;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body > #mkic-shop-links {
+  width: min(64rem, calc(100% - 2rem));
+  margin: 1rem auto 0;
+}
+
+#mkic-shop-links *,
+#mkic-shop-links *::before,
+#mkic-shop-links *::after {
+  box-sizing: border-box;
+}
+
+#mkic-shop-links .mkic-shop-links__eyebrow {
+  margin: 0;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e5dfae;
+}
+
+#mkic-shop-links .mkic-shop-links__title {
+  margin: 0.4rem 0 0;
+  text-align: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+#mkic-shop-links .mkic-shop-links__lead {
+  margin: 0.45rem auto 0;
+  max-width: 34rem;
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: rgba(240, 242, 230, 0.78);
+}
+
+#mkic-shop-links .mkic-shop-links__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+#mkic-shop-links .mkic-shop-links__list li:last-child {
+  grid-column: 1 / -1;
+}
+
+#mkic-shop-links .mkic-shop-links__list a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.7rem 0.85rem;
+  border-radius: 999px;
+  background: #526b70;
+  color: #f0f2e6;
+  text-decoration: none;
+  text-align: center;
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  border: 1px solid rgba(240, 242, 230, 0.12);
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+#mkic-shop-links .mkic-shop-links__list a:hover,
+#mkic-shop-links .mkic-shop-links__list a:focus-visible {
+  background: #40595a;
+  color: #e5dfae;
+}
+
+#mkic-shop-links .mkic-shop-links__list a:focus-visible {
+  outline: 2px solid #e5dfae;
+  outline-offset: 2px;
+}
+
+#mkic-shop-links .mkic-shop-links__list a:active {
+  transform: translateY(1px);
+}
+
+@media (min-width: 640px) {
+  #mkic-shop-links {
+    padding: 1.4rem 1.5rem 1.55rem;
+  }
+
+  body > #mkic-shop-links {
+    width: min(64rem, calc(100% - 3rem));
+    margin-top: 1.25rem;
+  }
+
+  #mkic-shop-links .mkic-shop-links__title {
+    font-size: 1.25rem;
+  }
+
+  #mkic-shop-links .mkic-shop-links__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.7rem;
+  }
+
+  #mkic-shop-links .mkic-shop-links__list li:last-child {
+    grid-column: auto;
+  }
+
+  #mkic-shop-links .mkic-shop-links__list a {
+    width: 100%;
+    min-width: 0;
+    padding-inline: 0.7rem;
+  }
+}
+
+@media (min-width: 960px) {
+  #mkic-shop-links .mkic-shop-links__list {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+
+  #mkic-shop-links .mkic-shop-links__list a {
+    font-size: 0.78rem;
+    padding-inline: 0.3rem;
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 1024px) {
+  body > #mkic-shop-links {
+    width: min(64rem, calc(100% - 5rem));
+    margin-top: 1.5rem;
+  }
+}
